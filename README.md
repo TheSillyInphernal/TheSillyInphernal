@@ -11,7 +11,7 @@
     
   ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Outfit&weight=800&size=17&duration=4991&pause=1005&color=934DA6&center=true&vCenter=true&width=435&lines=%22%22+I+would+always+win+against+you+.+%22%22;%22%22+I'm+quite+excited+for+this+next+match+.+%22%22;%22%22+I+don't+think+we+can+say+that+while+we're+live+.+%22%22)
 
-  DOM / MEGAPHONE⠀⠀✶⠀⠀HE / HIM
+  HE / HIM
 </br>
 </br>
 </br>
