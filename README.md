@@ -26,17 +26,19 @@
 </br>
 </br>
 </br>
-Hello! I'm Dom/Meagphone!
 </br>
-I'm autistic and have OCD, and am a Dom fictionkin!          (-   x)。˚ ᶻ 𝘇 𐰁
+[**ˢᵗʳᵃʷ ᴾᵃᵍᵉ!**](thesillyinphernal.straw.page)
 </br>
-I will usually be a Phighitng! pony at the phighting area on ponytown!
 </br>
-Pls don't be scared to come up to me and talk! I am socially anxious but I can open up easily!
 </br>
-I am mainly hyperfixated on Phighting but I do have some other interests! I am also very into writing and art ^^
+Hello! I'm Vine ^^
 </br>
-Pls look at my pronouns page to know what to refer to me as!!
+This Github is mainly for PonyTown! Please read my strawpage if you want info about me!!         (-   x)。˚ ᶻ 𝘇 𐰁
+</br>
+</br>
+</br>
+</br>
+<img align="center" img width="600" height="500" alt="subspace graphic" src="https://cdn.discordapp.com/attachments/1303845774119145582/1576681107854856232/image_3.png?ex=6b0dce35&is=6b0c7cb5&hm=5b3e59d5809dc25a56f7ad04528bf69f84fc6674eea232b33473abe55a4b24c5"/>
 </br>
 </br>
 </br>
