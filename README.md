@@ -38,7 +38,7 @@ This Github is mainly for PonyTown! Please read my strawpage if you want info ab
 </br>
 </br>
 </br>
-<img align="center" img width="600" height="500" alt="subspace graphic" src="https://cdn.discordapp.com/attachments/1303845774119145582/1576681107854856232/image_3.png?ex=6b0dce35&is=6b0c7cb5&hm=5b3e59d5809dc25a56f7ad04528bf69f84fc6674eea232b33473abe55a4b24c5"/>
+
 </br>
 </br>
 </br>
